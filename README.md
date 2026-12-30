@@ -11,6 +11,7 @@ I build practical web applications that help people and businesses manage their 
 | Project | What it does |
 | --- | --- |
 | **[LoginKon](https://loginkon.com)** | My SaaS product for productivity and business management, bringing tasks, reminders, calendars and other workflows into one platform. |
+| **[Ledger CRM portfolio demo](https://github.com/habib66hsz/crm-portfolio-demo)** | An interactive AI-assisted demo using fictional customers, orders and financial reporting, with public source and tests. |
 | **Retail CRM & order management** | A private business application for managing customers, invoices, orders, delivery status and follow-up reminders. |
 | **SEO and reporting workflows** | Tools and integrations for organizing website performance data, monitoring search visibility and supporting content decisions. |
 
